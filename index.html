@@ -3520,6 +3520,21 @@ body.mode-control #editorSelectBtn{display:none!important}
 #lockOverlayCard #btnGooglePlayRestore:hover,#lockOverlayCard #btnHaveLicense:hover{background:#152a48!important}
 @media(max-width:420px){#lockOverlayCard .play-plan-btn{min-height:59px!important;padding:10px 11px!important}#lockOverlayCard .simuplc-features-open{min-height:47px!important}}
 </style>
+<style id="simuplc-christmas-modal-v1">
+#lockOverlayCard .simuplc-christmas-offer{margin:12px 0 8px;padding:10px 8px;text-align:center;background:#173d34;color:#ffe6a1;border:1px solid #527b61;border-radius:12px;font-weight:850;font-size:1rem}
+#lockOverlayCard .simuplc-android-pro-banner{margin:8px 0 10px!important;padding:9px 11px!important}
+#lockOverlayCard .simuplc-features-open{margin-bottom:9px!important}
+#lockOverlayCard .billing-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px!important}
+#lockOverlayCard .billing-actions>*{grid-column:1/-1;min-width:0}
+#lockOverlayCard #btnGooglePlayAnnual,#lockOverlayCard #btnGooglePlayMonthly{grid-column:auto}
+#lockOverlayCard .play-plan-btn{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;text-align:start!important;gap:6px!important;white-space:normal!important;min-height:84px!important}
+#lockOverlayCard .play-plan-btn>span{font-size:.95rem!important;white-space:normal!important}
+#lockOverlayCard .play-plan-btn>small{font-size:clamp(1rem,4.5vw,1.45rem)!important;text-align:start!important;white-space:normal!important;overflow-wrap:anywhere;line-height:1.2!important}
+#lockOverlayCard #btnGooglePlayBuy>small{font-size:clamp(1.4rem,6vw,1.9rem)!important}
+#lockOverlayCard #btnGooglePlayBuy{min-height:100px!important}
+#lockOverlayCard .play-plan-btn:focus-visible{outline:2px solid #a9dfff;outline-offset:2px}
+@media(max-width:330px){#lockOverlayCard #btnGooglePlayAnnual,#lockOverlayCard #btnGooglePlayMonthly{grid-column:1/-1}}
+</style>
 </head>
 <body>
 <div id="simuplcBootScreen" aria-label="Cargando SimuPLC">
@@ -3596,6 +3611,7 @@ body.mode-control #editorSelectBtn{display:none!important}
       <h3 style="margin:0">🔓 Desbloquea SimuPLC PRO</h3>
       <button id="lockClose" aria-label="Cerrar" style="border:none;background:transparent;color:#cbd5f5;font-size:18px;font-weight:900;cursor:pointer;line-height:1">✕</button>
     </div>
+    <div class="simuplc-christmas-offer">🎄 ¡Aprovecha la oferta navideña!</div>
     <div class="simuplc-android-pro-banner"><strong>📱 SimuPLC PRO para Android</strong><span>Licencia exclusiva para Android · Compra segura mediante Google Play</span></div>
     <button id="simuplcFeaturesOpen" class="simuplc-features-open" type="button" aria-haspopup="dialog"><span>📋 Ver todas las funciones PRO</span><span aria-hidden="true">Ver detalles ›</span></button>
     <div class="billing-actions">
