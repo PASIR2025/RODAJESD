@@ -58,6 +58,7 @@ const APP_SHELL = [
   "./assets/js/webusb-serial-v21.js",
   "./cajetin_pro.html",
   "./control.html",
+  "./control.html?v=25.12-project-stability",
   "./diagnostico_usb_android.html",
   "./docs/generated-tests/fbd_pid_pwm_state.json",
   "./docs/generated-tests/ladder_pid_pwm_state.json",
@@ -111,11 +112,8 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.map((key) => key === CACHE_NAME ? Promise.resolve() : caches.delete(key))))
-      .then(() => self.clients.claim())
-  );
+  // La instalación refresca Control en la caché actual sin purgar datos del origen.
+  event.waitUntil(self.clients.claim());
 });
 
 async function localFallback(request, url) {
