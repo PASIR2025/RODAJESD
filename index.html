@@ -3535,6 +3535,8 @@ body.mode-control #editorSelectBtn{display:none!important}
 #lockOverlayCard .play-plan-btn:focus-visible{outline:2px solid #a9dfff;outline-offset:2px}
 @media(max-width:330px){#lockOverlayCard #btnGooglePlayAnnual,#lockOverlayCard #btnGooglePlayMonthly{grid-column:1/-1}}
 </style>
+<style>/* Los avisos de tema no deben bloquear los menús de Control. */
+#themeToast{pointer-events:none!important}</style>
 </head>
 <body>
 <div id="simuplcBootScreen" aria-label="Cargando SimuPLC">
