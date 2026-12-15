@@ -5512,11 +5512,7 @@ if ('serviceWorker' in navigator) {
   ready(function(){
     cleanDebugTextNodes();
     removeFloatingLibraryButton();
-    var obs = new MutationObserver(function(){
-      cleanDebugTextNodes();
-      removeFloatingLibraryButton();
-    });
-    try{ obs.observe(document.documentElement, {childList:true, subtree:true}); }catch(e){}
+    // Debug labels are static. Never walk the document on simulation updates.
   });
 })();
 </script>
@@ -5823,6 +5819,7 @@ if ('serviceWorker' in navigator) {
   };
 
   async function customNew(){
+    if(parent!==window&&parent.SimuPLCUnifiedProjects){parent.SimuPLCUnifiedProjects.openNew('ladder');return;}
     var ok = await window.SimuPLCModal.confirm('Se limpiará el editor actual. Tu otro modo no se tocará cuando sea posible.', 'Nuevo circuito');
     if(!ok) return;
     try{ if(typeof window.hideSplash === 'function') window.hideSplash(); }catch(_){ }
