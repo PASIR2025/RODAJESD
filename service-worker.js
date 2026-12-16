@@ -1,5 +1,5 @@
-// SimuPLC Android · HMI 4.9.2. Los datos del usuario se conservan por separado.
-const CACHE_NAME = 'simuplc-android-hmi-4.9.2';
+// SimuPLC Android · HMI 4.9.3. Los datos del usuario se conservan por separado.
+const CACHE_NAME = 'simuplc-android-hmi-4.9.3';
 const CONTROL_SHELL = [
   "./assets/logo/am4.png",
   "./assets/logo/aq.png",
@@ -23,7 +23,7 @@ const CONTROL_SHELL = [
   "./docs/audio/motor-industrial.mp3",
   "./docs/audio/motor-variador.mp3",
   "./index.html",
-  "./control.html?v=492-logo",
+  "./control.html?v=493-logo",
   "./ladder_mobile_compact.html?v=25.3",
   "./assets/css/edit-tools.css",
   "./assets/css/editor-themes.css",
