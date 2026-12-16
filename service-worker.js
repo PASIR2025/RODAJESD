@@ -1,6 +1,19 @@
-// SimuPLC Android · HMI 4.7.14. Los datos del usuario se conservan por separado.
-const CACHE_NAME = 'simuplc-android-hmi-4.7.14';
+// SimuPLC Android · HMI 4.9.1. Los datos del usuario se conservan por separado.
+const CACHE_NAME = 'simuplc-android-hmi-4.9.1';
 const CONTROL_SHELL = [
+  "./assets/logo/am4.png",
+  "./assets/logo/aq.png",
+  "./assets/logo/cpu8.png",
+  "./assets/logo/cpu8hv.png",
+  "./assets/logo/cpu9.png",
+  "./assets/logo/cpu9hv.png",
+  "./assets/logo/dm8.png",
+  "./assets/logo/dm8hv.png",
+  "./assets/logo/dm9.png",
+  "./assets/logo/dm9hv.png",
+  "./assets/logo/power.svg",
+  "./assets/js/split-view.js",
+  "./assets/css/split-view.css",
   "./docs/audio/motor-continuo.mp3",
   "./docs/audio/motor-potente.mp3",
   "./docs/audio/motor-directo.mp3",
@@ -10,7 +23,7 @@ const CONTROL_SHELL = [
   "./docs/audio/motor-industrial.mp3",
   "./docs/audio/motor-variador.mp3",
   "./index.html",
-  "./control.html?v=25.12-audio4713",
+  "./control.html?v=491-logo",
   "./ladder_mobile_compact.html?v=25.3",
   "./assets/css/edit-tools.css",
   "./assets/css/editor-themes.css",
@@ -56,7 +69,7 @@ const CONTROL_SHELL = [
   "./assets/js/hmi-processes-v435.js?v=4713",
   "./assets/js/hmi-mixer.js?v=4713",
   "./assets/js/hmi-network-v440.js?v=4713",
-  "./assets/js/hmi-air.js?v=4714",
+  "./assets/js/hmi-air.js?v=480",
   "./assets/js/machine-audio.js?v=4713",
   "./assets/js/hmi-hoses.js?v=4713",
   "./assets/css/hmi-conveyor-v460.css",
